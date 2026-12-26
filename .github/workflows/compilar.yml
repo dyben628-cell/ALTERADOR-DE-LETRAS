@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 8.0.x
-      - run: choco install innosetup --version=6.4.3 --allow-downgrade -y
+      - run: choco install innosetup --version=6.7.1 --allow-downgrade -y
       - run: .\compilar.bat
         shell: cmd
       - uses: actions/upload-artifact@v4
