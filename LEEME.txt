@@ -1,0 +1,5 @@
+COMPILAR (Windows): instale .NET 8 SDK e Inno Setup 6 y ejecute compilar.bat.
+El instalador queda en la carpeta Output. La primera compilación necesita Internet para descargar paquetes; la app instalada no.
+ESTADO: código sin compilar ni probar.
+PENDIENTE: Configuración, Mis Letras con SQLite, DOCX, selector de voz/velocidad/volumen, pausa,
+resto de opciones avanzadas, icono propio, animaciones, ecualizadores y diseño fiel completo.
